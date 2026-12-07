@@ -1,3 +1,4 @@
+import React from "react";
 import { useEffect, useState } from "react";
 import { getAuctions } from "../api";
 import AuctionCard from "../components/AuctionCard";
