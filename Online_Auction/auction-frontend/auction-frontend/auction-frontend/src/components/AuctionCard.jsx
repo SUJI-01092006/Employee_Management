@@ -1,3 +1,4 @@
+import React from "react";
 import { Link } from "react-router-dom";
 
 const money = (value) => `₹${Number(value ?? 0).toLocaleString("en-IN")}`;
